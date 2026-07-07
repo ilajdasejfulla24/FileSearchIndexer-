@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="700" viewBox="0 0 1100 700">
+  <rect width="1100" height="700" fill="#f3f4f6"/>
+  <rect x="18" y="18" width="1064" height="664" rx="6" fill="#ffffff" stroke="#c9ced6"/>
+  <text x="42" y="58" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#111827">File Search Indexer</text>
+  <rect x="42" y="86" width="1016" height="70" rx="4" fill="#f9fafb" stroke="#d1d5db"/>
+  <text x="58" y="115" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#374151">Folder</text>
+  <rect x="112" y="96" width="720" height="36" rx="3" fill="#ffffff" stroke="#bfc5ce"/>
+  <text x="126" y="119" font-family="Consolas, monospace" font-size="14" fill="#4b5563">C:\Users\HP\Documents</text>
+  <rect x="848" y="96" width="82" height="36" rx="3" fill="#e5e7eb" stroke="#bfc5ce"/>
+  <text x="866" y="119" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#111827">Browse</text>
+  <rect x="946" y="96" width="82" height="36" rx="3" fill="#2563eb" stroke="#1d4ed8"/>
+  <text x="972" y="119" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#ffffff">Scan</text>
+  <rect x="42" y="174" width="1016" height="118" rx="4" fill="#f9fafb" stroke="#d1d5db"/>
+  <text x="58" y="204" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#374151">Name</text>
+  <rect x="104" y="184" width="170" height="34" rx="3" fill="#ffffff" stroke="#bfc5ce"/>
+  <text x="116" y="206" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#6b7280">report</text>
+  <text x="294" y="204" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#374151">Extension</text>
+  <rect x="370" y="184" width="120" height="34" rx="3" fill="#ffffff" stroke="#bfc5ce"/>
+  <text x="382" y="206" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#6b7280">pdf</text>
+  <text x="512" y="204" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#374151">Min bytes</text>
+  <rect x="590" y="184" width="120" height="34" rx="3" fill="#ffffff" stroke="#bfc5ce"/>
+  <text x="732" y="204" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#374151">Max bytes</text>
+  <rect x="812" y="184" width="120" height="34" rx="3" fill="#ffffff" stroke="#bfc5ce"/>
+  <text x="58" y="258" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#374151">Sort</text>
+  <rect x="104" y="238" width="110" height="34" rx="3" fill="#ffffff" stroke="#bfc5ce"/>
+  <text x="116" y="260" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#111827">date</text>
+  <text x="234" y="258" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#374151">Order</text>
+  <rect x="288" y="238" width="110" height="34" rx="3" fill="#ffffff" stroke="#bfc5ce"/>
+  <text x="300" y="260" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#111827">desc</text>
+  <rect x="848" y="238" width="82" height="34" rx="3" fill="#2563eb" stroke="#1d4ed8"/>
+  <text x="868" y="260" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#ffffff">Search</text>
+  <rect x="946" y="238" width="82" height="34" rx="3" fill="#e5e7eb" stroke="#bfc5ce"/>
+  <text x="973" y="260" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#111827">Clear</text>
+  <rect x="42" y="314" width="1016" height="284" rx="4" fill="#ffffff" stroke="#d1d5db"/>
+  <rect x="42" y="314" width="1016" height="38" rx="4" fill="#eef2f7"/>
+  <text x="58" y="338" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#374151">Name</text>
+  <text x="290" y="338" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#374151">Ext</text>
+  <text x="380" y="338" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#374151">Size</text>
+  <text x="500" y="338" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#374151">Modified</text>
+  <text x="690" y="338" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#374151">Path</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#111827">
+    <text x="58" y="382">report-q2.pdf</text><text x="290" y="382">pdf</text><text x="380" y="382">1.4 MB</text><text x="500" y="382">2026-07-08 01:10:42</text><text x="690" y="382">C:\Users\HP\Documents\report-q2.pdf</text>
+    <text x="58" y="424">notes.txt</text><text x="290" y="424">txt</text><text x="380" y="424">8.1 KB</text><text x="500" y="424">2026-07-07 21:43:09</text><text x="690" y="424">C:\Users\HP\Documents\notes.txt</text>
+    <text x="58" y="466">photo-index.csv</text><text x="290" y="466">csv</text><text x="380" y="466">42.0 KB</text><text x="500" y="466">2026-07-06 15:19:33</text><text x="690" y="466">C:\Users\HP\Documents\data\photo-index.csv</text>
+  </g>
+  <line x1="42" y1="394" x2="1058" y2="394" stroke="#e5e7eb"/>
+  <line x1="42" y1="436" x2="1058" y2="436" stroke="#e5e7eb"/>
+  <line x1="42" y1="478" x2="1058" y2="478" stroke="#e5e7eb"/>
+  <rect x="42" y="616" width="86" height="34" rx="3" fill="#e5e7eb" stroke="#bfc5ce"/>
+  <text x="59" y="638" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#111827">Previous</text>
+  <text x="148" y="638" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#374151">Page 1</text>
+  <rect x="214" y="616" width="66" height="34" rx="3" fill="#e5e7eb" stroke="#bfc5ce"/>
+  <text x="234" y="638" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#111827">Next</text>
+  <rect x="770" y="616" width="126" height="34" rx="3" fill="#e5e7eb" stroke="#bfc5ce"/>
+  <text x="786" y="638" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#111827">Recently Added</text>
+  <rect x="914" y="616" width="144" height="34" rx="3" fill="#e5e7eb" stroke="#bfc5ce"/>
+  <text x="932" y="638" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#111827">Possible Duplicates</text>
+  <text x="42" y="672" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#4b5563">Scan complete. Indexed 1,248 file(s).</text>
+</svg>
